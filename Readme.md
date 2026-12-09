@@ -28,9 +28,12 @@ as this lifetime is not expired a PSR-15 middleware recognizes the GET parameter
 grants access to the language. The parameter is stored in a Cookie so that the GET parameter is
 not needed on every request.
 
----
+## Credits
 
+Authorized Preview is maintained by
+[b13 GmbH](https://b13.com/?utm_source=readme&utm_medium=referral&utm_campaign=authorized-preview), Stuttgart, Germany.
 
-_Made by [b13](https://b13.com) with ♥_
-
-[Find more TYPO3 extensions we have developed](https://b13.com/useful-typo3-extensions-from-b13-to-you) that help us deliver value in client projects. As part of the way we work, we focus on testing and best practices to ensure long-term performance, reliability, and results in all our code.
+[Find more TYPO3 extensions we have developed](https://b13.com/typo3-extensions?utm_source=readme&utm_medium=referral&utm_campaign=authorized-preview)
+that help us deliver value in client projects. As part of our work, we focus on
+testing and best practices to ensure long-term performance, reliability, and
+results in all our code.
